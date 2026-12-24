@@ -897,12 +897,22 @@
         }
       },
       "heated_dry": {
-        "name": "스마트 건조",
+        "name": "열풍 건조",
         "state": {
-          "off": "끄기",
-          "low": "낮음",
-          "high": "높음",
-          "extra_high": "매우 높음"
+          "off": "꺼짐",
+          "low": "일반",
+          "high": "강력",
+          "extra_high": "최강"
+        }
+      },
+      "space_humidity": {
+        "name": "공간 습도",
+        "state": {
+          "none": "꺼짐",
+          "high": "1단 (꿉꿉하지 않게)",
+          "appropriate": "2단 (적정습도로 쾌적하게)",
+          "low": "3단 (적정습도보다 뽀송하게)",
+          "extra_low": "4단 (강력제습으로 더 뽀송하게)"
         }
       },
       "hot_water_temperature": {
@@ -1151,13 +1161,14 @@
       "spin_speed": {
         "name": "탈수 세기",
         "state": {
-          "rinse_hold": "헹굼 후 대기",
+          "rinse_hold": "배수 안 함",
+          "delicate": "1단 (섬세)",
           "no_spin": "탈수 안 함",
-          "low": "약",
-          "medium": "중",
-          "high": "강",
+          "low": "2단 (약)",
+          "medium": "3단 (중)",
+          "high": "4단 (강)",
           "extra_low": "매우 낮음",
-          "extra_high": "매우 높음",
+          "extra_high": "5단 (최강)",
           "400": "400 rpm",
           "600": "600 rpm",
           "800": "800 rpm",

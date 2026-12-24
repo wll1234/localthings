@@ -905,6 +905,16 @@
           "extra_high": "Veoma visoko"
         }
       },
+      "space_humidity": {
+        "name": "Space humidity",
+        "state": {
+          "none": "Off",
+          "high": "Level 1",
+          "appropriate": "Level 2",
+          "low": "Level 3",
+          "extra_low": "Level 4"
+        }
+      },
       "hot_water_temperature": {
         "name": "Temperatura tople vode"
       },
@@ -1152,6 +1162,7 @@
         "name": "Brzina centrifuge",
         "state": {
           "rinse_hold": "Zadržavanje ispiranja",
+          "delicate": "Delicate",
           "no_spin": "Bez centrifuge",
           "low": "Niska",
           "medium": "Srednja",

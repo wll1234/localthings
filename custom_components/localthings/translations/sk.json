@@ -905,6 +905,16 @@
           "extra_high": "Extra vysoké"
         }
       },
+      "space_humidity": {
+        "name": "Space humidity",
+        "state": {
+          "none": "Off",
+          "high": "Level 1",
+          "appropriate": "Level 2",
+          "low": "Level 3",
+          "extra_low": "Level 4"
+        }
+      },
       "hot_water_temperature": {
         "name": "Teplota horúcej vody"
       },
@@ -1152,6 +1162,7 @@
         "name": "Rýchlosť odstreďovania",
         "state": {
           "rinse_hold": "Zadržanie plákania",
+          "delicate": "Delicate",
           "no_spin": "Bez odstreďovania",
           "low": "Nízka",
           "medium": "Stredná",

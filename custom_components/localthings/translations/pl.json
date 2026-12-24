@@ -905,6 +905,16 @@
           "extra_high": "Bardzo wysoka"
         }
       },
+      "space_humidity": {
+        "name": "Space humidity",
+        "state": {
+          "none": "Off",
+          "high": "Level 1",
+          "appropriate": "Level 2",
+          "low": "Level 3",
+          "extra_low": "Level 4"
+        }
+      },
       "hot_water_temperature": {
         "name": "Temperatura gorącej wody"
       },
@@ -1152,6 +1162,7 @@
         "name": "Prędkość wirowania",
         "state": {
           "rinse_hold": "Zatrzymanie płukania",
+          "delicate": "Delicate",
           "no_spin": "Bez wirowania",
           "low": "Niska",
           "medium": "Średnia",

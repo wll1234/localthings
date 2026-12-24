@@ -905,6 +905,16 @@
           "extra_high": "Très élevé"
         }
       },
+      "space_humidity": {
+        "name": "Space humidity",
+        "state": {
+          "none": "Off",
+          "high": "Level 1",
+          "appropriate": "Level 2",
+          "low": "Level 3",
+          "extra_low": "Level 4"
+        }
+      },
       "hot_water_temperature": {
         "name": "Température de l'eau chaude"
       },
@@ -1152,6 +1162,7 @@
         "name": "Vitesse d'essorage",
         "state": {
           "rinse_hold": "Arrêt cuve pleine",
+          "delicate": "Delicate",
           "no_spin": "Sans essorage",
           "low": "Faible",
           "medium": "Moyenne",

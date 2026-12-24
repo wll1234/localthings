@@ -905,6 +905,16 @@
           "extra_high": "Extra alta"
         }
       },
+      "space_humidity": {
+        "name": "Space humidity",
+        "state": {
+          "none": "Off",
+          "high": "Level 1",
+          "appropriate": "Level 2",
+          "low": "Level 3",
+          "extra_low": "Level 4"
+        }
+      },
       "hot_water_temperature": {
         "name": "Temperatura acqua calda"
       },
@@ -1152,6 +1162,7 @@
         "name": "Centrifuga",
         "state": {
           "rinse_hold": "Mantieni in ammollo senza centrifuga",
+          "delicate": "Delicate",
           "no_spin": "Scarico acqua senza centrifuga",
           "low": "Bassa",
           "medium": "Media",

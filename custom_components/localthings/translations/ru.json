@@ -905,6 +905,16 @@
           "extra_high": "Очень высокий"
         }
       },
+      "space_humidity": {
+        "name": "Space humidity",
+        "state": {
+          "none": "Off",
+          "high": "Level 1",
+          "appropriate": "Level 2",
+          "low": "Level 3",
+          "extra_low": "Level 4"
+        }
+      },
       "hot_water_temperature": {
         "name": "Температура горячей воды"
       },
@@ -1152,6 +1162,7 @@
         "name": "Скорость отжима",
         "state": {
           "rinse_hold": "Остановка с водой после полоскания",
+          "delicate": "Delicate",
           "no_spin": "Без отжима",
           "low": "Низкая",
           "medium": "Средняя",

@@ -905,6 +905,16 @@
           "extra_high": "Веома високо"
         }
       },
+      "space_humidity": {
+        "name": "Space humidity",
+        "state": {
+          "none": "Off",
+          "high": "Level 1",
+          "appropriate": "Level 2",
+          "low": "Level 3",
+          "extra_low": "Level 4"
+        }
+      },
       "hot_water_temperature": {
         "name": "Температура топле воде"
       },
@@ -1152,6 +1162,7 @@
         "name": "Брзина центрифуге",
         "state": {
           "rinse_hold": "Задржавање испирања",
+          "delicate": "Delicate",
           "no_spin": "Без центрифуге",
           "low": "Ниске",
           "medium": "Средња",

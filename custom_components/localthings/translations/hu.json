@@ -1164,7 +1164,8 @@
           "1000": "1000 ford./perc",
           "1200": "1200 ford./perc",
           "1400": "1400 ford./perc",
-          "1600": "1600 ford./perc"
+          "1600": "1600 ford./perc",
+          "delicate": "Delicate"
         }
       },
       "dryer_temperature": {
@@ -1770,6 +1771,16 @@
           "47": "Kisállatos szárítás",
           "0d": "Állványos szárítás",
           "48": "Helyiségápolás+"
+        }
+      },
+      "space_humidity": {
+        "name": "Space humidity",
+        "state": {
+          "none": "Off",
+          "high": "Level 1",
+          "appropriate": "Level 2",
+          "low": "Level 3",
+          "extra_low": "Level 4"
         }
       }
     },

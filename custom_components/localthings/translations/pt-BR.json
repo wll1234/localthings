@@ -905,6 +905,16 @@
           "extra_high": "Extra alto"
         }
       },
+      "space_humidity": {
+        "name": "Space humidity",
+        "state": {
+          "none": "Off",
+          "high": "Level 1",
+          "appropriate": "Level 2",
+          "low": "Level 3",
+          "extra_low": "Level 4"
+        }
+      },
       "hot_water_temperature": {
         "name": "Temperatura da água quente"
       },
@@ -1152,6 +1162,7 @@
         "name": "Velocidade de centrifugação",
         "state": {
           "rinse_hold": "Manter em enxágue",
+          "delicate": "Delicate",
           "no_spin": "Sem centrifugação",
           "low": "Baixo",
           "medium": "Médio",
