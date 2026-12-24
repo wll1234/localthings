@@ -2182,7 +2182,10 @@
           "cooling": "Cooling",
           "predrain": "Pre-drain",
           "prewash": "Pre-wash",
-          "sanitizing": "Sanitizing"
+          "sanitizing": "Sanitizing",
+          "aiwash": "AI washing",
+          "airinse": "AI rinsing",
+          "aispin": "AI spinning"
         }
       },
       "progress_percentage": {

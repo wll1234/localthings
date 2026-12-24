@@ -2182,7 +2182,10 @@
           "cooling": "Chlazení",
           "predrain": "Vypouštění",
           "prewash": "Předpírka",
-          "sanitizing": "Dezinfekce"
+          "sanitizing": "Dezinfekce",
+          "aiwash": "AI praní",
+          "airinse": "AI máchání",
+          "aispin": "AI odstřeďování"
         }
       },
       "progress_percentage": {

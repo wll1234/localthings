@@ -2182,7 +2182,10 @@
           "cooling": "Hűtés",
           "predrain": "Kezdeti vízleeresztés",
           "prewash": "Előmosás",
-          "sanitizing": "Fertőtlenítés"
+          "sanitizing": "Fertőtlenítés",
+          "aiwash": "AI mosás",
+          "airinse": "AI öblítés",
+          "aispin": "AI centrifugálás"
         }
       },
       "progress_percentage": {

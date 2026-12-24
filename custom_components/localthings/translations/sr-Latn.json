@@ -2182,7 +2182,10 @@
           "cooling": "Hlađenje",
           "predrain": "Prethodno ispuštanje vode",
           "prewash": "Pretpranje",
-          "sanitizing": "Sanitizacija"
+          "sanitizing": "Sanitizacija",
+          "aiwash": "AI pranje",
+          "airinse": "AI ispiranje",
+          "aispin": "AI centrifuga"
         }
       },
       "progress_percentage": {

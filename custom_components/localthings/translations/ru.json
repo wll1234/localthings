@@ -2182,7 +2182,10 @@
           "cooling": "Охлаждение",
           "predrain": "Предварительный слив",
           "prewash": "Предварительная стирка",
-          "sanitizing": "Санобработка"
+          "sanitizing": "Санобработка",
+          "aiwash": "AI-стирка",
+          "airinse": "AI-полоскание",
+          "aispin": "AI-отжим"
         }
       },
       "progress_percentage": {

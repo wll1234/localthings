@@ -2182,7 +2182,10 @@
           "cooling": "Chłodzenie",
           "predrain": "Wstępne odpompowanie",
           "prewash": "Pranie wstępne",
-          "sanitizing": "Dezynfekcja"
+          "sanitizing": "Dezynfekcja",
+          "aiwash": "Pranie AI",
+          "airinse": "Płukanie AI",
+          "aispin": "Wirowanie AI"
         }
       },
       "progress_percentage": {

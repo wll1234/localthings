@@ -2731,7 +2731,10 @@
           "cooling": "Enfriamiento",
           "predrain": "Drenaje previo",
           "prewash": "Prelavado",
-          "sanitizing": "Desinfección"
+          "sanitizing": "Desinfección",
+          "aiwash": "Lavado AI",
+          "airinse": "Enjuague AI",
+          "aispin": "Centrifugado AI"
         }
       },
       "progress_percentage": {

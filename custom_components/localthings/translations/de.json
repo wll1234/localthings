@@ -2176,7 +2176,10 @@
           "cooling": "Abkühlen",
           "predrain": "Abpumpen",
           "prewash": "Vorwäsche",
-          "sanitizing": "Hygienespülung"
+          "sanitizing": "Hygienespülung",
+          "aiwash": "AI-Waschen",
+          "airinse": "AI-Spülen",
+          "aispin": "AI-Schleudern"
         }
       },
       "progress_percentage": {

@@ -2182,7 +2182,10 @@
           "cooling": "Resfriando",
           "predrain": "Pré-drenagem",
           "prewash": "Pré-lavagem",
-          "sanitizing": "Higienizando"
+          "sanitizing": "Higienizando",
+          "aiwash": "Lavagem AI",
+          "airinse": "Enxágue AI",
+          "aispin": "Centrifugação AI"
         }
       },
       "progress_percentage": {

@@ -2182,7 +2182,10 @@
           "cooling": "Koelen",
           "predrain": "Vooraf afpompen",
           "prewash": "Voorwas",
-          "sanitizing": "Ontsmetten"
+          "sanitizing": "Ontsmetten",
+          "aiwash": "AI-wassen",
+          "airinse": "AI-spoelen",
+          "aispin": "AI-centrifugeren"
         }
       },
       "progress_percentage": {
